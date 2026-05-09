@@ -1,0 +1,64 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.font-open-sans{
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+}
+
+
+
+.navbar{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 20px 80px;
+    background: white;
+}
+
+
+.logo img {
+   height: 40px;
+}
+
+
+.nav-links{
+    position: absolute;
+    left: 50%;
+
+    display: flex;
+    gap: 40px;
+    justify-content: space-between;
+    align-items: center;    
+
+    list-style: none;
+}
+
+.nav-links a{
+    
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    
+}
+.nav-links li a{
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+
+.nav-btn{
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    background: #4CAF50;
+    color: white;
+    cursor: pointer;
+}
